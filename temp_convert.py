@@ -7,16 +7,16 @@
 
 
 def calculate_temp():
-    # get user temparature as celsius
-    user_temp = input("Enter the temparature in degress celsius: ")
+    # get user temperature as celsius
+    user_temp = input("Enter the temperature in degress celsius: ")
 
     # convert the data to an integer
     temp_cel = float(user_temp)
 
-    # convert the te,parature to fahrenheit
+    # convert the temperature to fahrenheit
     temp_fah = (9 / 5) * temp_cel + 32
 
-    # display temparature in fahrenheit
+    # display temperature in fahrenheit
     print("{} degress celsius is {:.2f} degress fahrenheit".format(temp_cel, temp_fah))
 
 
